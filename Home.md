@@ -4,7 +4,7 @@
 
 ## **Links:**
 
-### Sensor:
+### Sensor* 
 https://de.wikipedia.org/wiki/Hall-Sensor
 https://www.pkwteile.de/ridex/8336167
 https://www.kfztech.de/kfztechnik/elo/sensoren/drehazahlsensor.htm
